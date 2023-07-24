@@ -1,5 +1,3 @@
-## Welcome Function
-
 ### Description
 * API Server Check
 * End-Point Suitability Check
