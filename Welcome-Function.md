@@ -1,8 +1,8 @@
 ## Welcome Function
 
 ### Description
-* API 서버 체크
-* End-Point 적합화 체크
+* API Server Check
+* End-Point Suitability Check
 
 ### Request
 * auth type : No Auth,
