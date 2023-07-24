@@ -21,19 +21,33 @@
 * Response value :
 
 {
+
     "id": 1,
+
     "status": true,
+
     "node": "Naxion",
+
     "type": "Erc20",
+
     "name": "Ublox Nitrogen",
+
     "symbol": "Ubn",
+
     "owneremail": "NetworkMaster",
+
     "owneraddress": "NetworkMasterAddress",
+
     "contractaddress": ”contract Address",
+
     "TxHash": "NetworkMasterTxHash",
+
     "AffiliateId": "Developer’s Email",
+
     "created_at": "2023-05-26T05:19:20Z",
+
     "updated_at": "2023-05-26T05:19:20Z"
+
 }
 
 
